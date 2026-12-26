@@ -10,9 +10,9 @@
 
 #define WIFI_IS_USED
 
-#define ESP32_S2_FIRMWARE_VERSION                 "v4.3.1"
-#define ESP32_S3_FIRMWARE_VERSION                 "v4.3.1"
-#define ESP32_S2_MINI_FIRMWARE_VERSION            "v4.3.1"
+#define ESP32_S2_FIRMWARE_VERSION                 "v4.4.0"
+#define ESP32_S3_FIRMWARE_VERSION                 "v4.4.0"
+#define ESP32_S2_MINI_FIRMWARE_VERSION            "v4.4.0"
 #define ESP32_WROOM_DA_MODULE_FIRMWARE_VERSION    "v4.2.1"
 const std::string kFirmwareDate = "Dec 26, 2026";
 
