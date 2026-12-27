@@ -3,15 +3,15 @@
 
 #include <string>
 
-// #define MCU_IS_ESP32_S2
-#define MCU_IS_ESP32_S2_MINI
+#define MCU_IS_ESP32_S2
 // #define MCU_IS_ESP32_S3
+// #define MCU_IS_ESP32_S2_MINI
 
 #define WIFI_IS_USED
 
 #define ESP32_S2_FIRMWARE_VERSION                 "v4.4.0"
-#define ESP32_S2_MINI_FIRMWARE_VERSION            "v4.4.2"
 #define ESP32_S3_FIRMWARE_VERSION                 "v4.4.0"
+#define ESP32_S2_MINI_FIRMWARE_VERSION            "v4.4.0"
 
 const std::string kFirmwareDate = "Dec 26, 2026";
 
